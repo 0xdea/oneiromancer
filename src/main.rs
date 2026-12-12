@@ -14,7 +14,7 @@ const AUTHORS: &str = env!("CARGO_PKG_AUTHORS");
 
 fn main() -> ExitCode {
     eprintln!("{PROGRAM} {VERSION} - GenAI assistant for pseudocode analysis");
-    eprintln!("Copyright (c) 2025-2026 {AUTHORS}");
+    eprintln!("Copyright (c) 2025-2027 {AUTHORS}");
     eprintln!();
 
     // Parse command line arguments.
