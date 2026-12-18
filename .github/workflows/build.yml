@@ -54,7 +54,7 @@ jobs:
           CARGO_BUILD_WARNINGS: deny
         run: cargo clippy --all-targets --locked -- -D warnings
       - name: install cargo-audit
-        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
+        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
         with:
           tool: cargo-audit
       - name: audit
@@ -66,7 +66,7 @@ jobs:
       - name: test
         run: cargo test --locked
       - name: semver-checks
-        uses: obi1kenobi/cargo-semver-checks-action@6b69fcf40e9b5fb17adeb57e4b6ecd020649a239 # v2.9
+        uses: obi1kenobi/cargo-semver-checks-action@ca1782ea2c032f531b2c3fc696c447fa4962536d # v2.10
 
   build-macos:
     name: build-macos
